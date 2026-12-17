@@ -16,7 +16,7 @@ about:
       href: mailto:rroy4@huskers.unl.edu
     - icon: file-text
       text: CV
-      href: /documents/rr_cv_current.pdf
+      href: /documents/robert_roy_cv_11.23.2026.pdf
 ---
 
 ::: {style="float: right; position; right: 20px; padding: 10px;"}
